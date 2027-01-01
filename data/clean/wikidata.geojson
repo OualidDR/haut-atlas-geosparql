@@ -1,0 +1,345 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Q27529618",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.82655,
+          31.17595
+        ]
+      },
+      "properties": {
+        "wikidata": "Q27529618",
+        "name": "Anngour",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q29096937",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9644,
+          31.1566
+        ]
+      },
+      "properties": {
+        "wikidata": "Q29096937",
+        "name": "Adrar Agouni",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q29096949",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.903611111,
+          31.154722222
+        ]
+      },
+      "properties": {
+        "wikidata": "Q29096949",
+        "name": "Q29096949",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q72976297",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.84535,
+          31.15625
+        ]
+      },
+      "properties": {
+        "wikidata": "Q72976297",
+        "name": "Q72976297",
+        "kind": "refuge de montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q72976304",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.92118,
+          31.1408
+        ]
+      },
+      "properties": {
+        "wikidata": "Q72976304",
+        "name": "Q72976304",
+        "kind": "refuge de montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q3423265",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.93796,
+          31.0639
+        ]
+      },
+      "properties": {
+        "wikidata": "Q3423265",
+        "name": "refuge du Toubkal",
+        "kind": "refuge de montagne",
+        "elevation_m": 3207.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q71706399",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.96229,
+          31.076
+        ]
+      },
+      "properties": {
+        "wikidata": "Q71706399",
+        "name": "refuge de Tazaghart",
+        "kind": "refuge de montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q503433",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.916111111,
+          31.061944444
+        ]
+      },
+      "properties": {
+        "wikidata": "Q503433",
+        "name": "djebel Toubkal",
+        "kind": "montagne",
+        "elevation_m": 4167.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q2479152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.94722222,
+          31.03638889
+        ]
+      },
+      "properties": {
+        "wikidata": "Q2479152",
+        "name": "djebel Ouanoukrim",
+        "kind": "montagne",
+        "elevation_m": 4089.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27509820",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8304,
+          31.0801
+        ]
+      },
+      "properties": {
+        "wikidata": "Q27509820",
+        "name": "Adrar n' Tiniline",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27510192",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9603,
+          31.0584
+        ]
+      },
+      "properties": {
+        "wikidata": "Q27510192",
+        "name": "Tazaghârt",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27529317",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.86761,
+          31.11936
+        ]
+      },
+      "properties": {
+        "wikidata": "Q27529317",
+        "name": "Aksoual",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27532620",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9424,
+          31.08
+        ]
+      },
+      "properties": {
+        "wikidata": "Q27532620",
+        "name": "Jebel Aguelzim",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28953173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.98031,
+          31.08358
+        ]
+      },
+      "properties": {
+        "wikidata": "Q28953173",
+        "name": "Q28953173",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28953176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.90411,
+          31.05381
+        ]
+      },
+      "properties": {
+        "wikidata": "Q28953176",
+        "name": "Q28953176",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28953178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.941666666,
+          31.112222222
+        ]
+      },
+      "properties": {
+        "wikidata": "Q28953178",
+        "name": "Q28953178",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28953180",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.893888888,
+          31.081111111
+        ]
+      },
+      "properties": {
+        "wikidata": "Q28953180",
+        "name": "Q28953180",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28953182",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.903333333,
+          31.075
+        ]
+      },
+      "properties": {
+        "wikidata": "Q28953182",
+        "name": "Q28953182",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28953194",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.99615,
+          31.04355
+        ]
+      },
+      "properties": {
+        "wikidata": "Q28953194",
+        "name": "Q28953194",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q29096940",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9814,
+          31.0082
+        ]
+      },
+      "properties": {
+        "wikidata": "Q29096940",
+        "name": "Q29096940",
+        "kind": "montagne",
+        "elevation_m": null
+      }
+    }
+  ]
+}

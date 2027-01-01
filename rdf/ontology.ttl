@@ -1,0 +1,45 @@
+@prefix : <http://example.org/atlas/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:ontology a owl:Ontology ;
+    rdfs:label "Itinéraires et écotourisme dans le Haut Atlas"@fr ;
+    owl:versionInfo "1.0" .
+
+geo:Feature a owl:Class .
+geo:Geometry a owl:Class .
+geo:hasGeometry a owl:ObjectProperty ;
+    rdfs:domain geo:Feature ; rdfs:range geo:Geometry .
+geo:asWKT a owl:DatatypeProperty ;
+    rdfs:domain geo:Geometry ; rdfs:range geo:wktLiteral .
+geo:wktLiteral a rdfs:Datatype .
+
+:Trail a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Sentier"@fr .
+:Route a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Itinéraire"@fr .
+:Hut a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Refuge"@fr .
+:Peak a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Sommet"@fr .
+:Village a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Village ou hameau"@fr .
+:WaterSource a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Point d’eau"@fr .
+:ProtectedArea a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Zone protégée"@fr .
+
+:LinearFeature a owl:Class ; owl:equivalentClass [ a owl:Class ; owl:unionOf (:Trail :Route) ] .
+:Landmark a owl:Class ; owl:equivalentClass [ a owl:Class ; owl:unionOf (:Village :Hut :Peak :WaterSource) ] .
+
+:length a owl:DatatypeProperty ; rdfs:label "Longueur en mètres"@fr ;
+    rdfs:domain :LinearFeature ; rdfs:range xsd:decimal .
+:difficulty a owl:DatatypeProperty ; rdfs:label "Difficulté technique SAC"@fr ;
+    rdfs:domain :LinearFeature ; rdfs:range xsd:string .
+:surface a owl:DatatypeProperty ; rdfs:label "Revêtement"@fr ;
+    rdfs:domain :LinearFeature ; rdfs:range xsd:string .
+:elevation a owl:DatatypeProperty ; rdfs:label "Altitude en mètres"@fr ;
+    rdfs:domain geo:Feature ; rdfs:range xsd:decimal .
+:connects a owl:ObjectProperty ; rdfs:label "dessert"@fr ;
+    rdfs:domain :LinearFeature ; rdfs:range :Landmark .
+:startsAt a owl:ObjectProperty ; rdfs:subPropertyOf :connects ;
+    rdfs:label "commence à"@fr ; rdfs:domain :LinearFeature ; rdfs:range :Landmark .
+:endsAt a owl:ObjectProperty ; rdfs:subPropertyOf :connects ;
+    rdfs:label "se termine à"@fr ; rdfs:domain :LinearFeature ; rdfs:range :Landmark .
+:hasTrail a owl:ObjectProperty ; rdfs:label "emprunte le sentier"@fr ;
+    rdfs:domain :Route ; rdfs:range :Trail .

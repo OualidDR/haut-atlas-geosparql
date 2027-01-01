@@ -1,0 +1,317 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/6863610785",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6863610785,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/6863610785",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.905960600000001,
+          31.123723600000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/6966566364",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6966566364,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/6966566364",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.837134900000002,
+          31.156030099999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/8808882817",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 8808882817,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/8808882817",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8681749,
+          31.020468100000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/9814430837",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 9814430837,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/9814430837",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.831548499999999,
+          31.017559300000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/9814461834",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 9814461834,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/9814461834",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9285003000000005,
+          31.1118699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/9814462931",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 9814462931,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/9814462931",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8612805,
+          31.017410699999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/11053307678",
+      "properties": {
+        "name": "Irhir n'Taghbaloute",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11053307678,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/11053307678",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.874936400000001,
+          31.074338199999985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/11584126175",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11584126175,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/11584126175",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8268354,
+          31.050870499999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/11584200002",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11584200002,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/11584200002",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9053351,
+          31.034738499999992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/11584210498",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11584210498,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/11584210498",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.926256600000001,
+          31.0489402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/11948072862",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11948072862,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/11948072862",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9368897,
+          31.0633846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/11948104531",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11948104531,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/11948104531",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8731486,
+          31.06931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/watersource/node/13326932973",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 13326932973,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/watersource/node/13326932973",
+        "atlas_class": "WaterSource"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8574381,
+          31.0613146
+        ]
+      }
+    }
+  ]
+}

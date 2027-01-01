@@ -1,0 +1,993 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/87828608",
+      "properties": {
+        "name": "Jbel Toubkal جبل توبقال",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": "Q503433",
+        "highway": null,
+        "ref": null,
+        "osm_id": 87828608,
+        "osm_type": "node",
+        "elevation_m": 4167.0,
+        "uri": "http://example.org/atlas/peak/node/87828608",
+        "atlas_class": "Peak",
+        "wd_name": "djebel Toubkal",
+        "wd_elevation_m": 4167.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9149438,
+          31.059831800000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/431318775",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 431318775,
+        "osm_type": "node",
+        "elevation_m": 2335.0,
+        "uri": "http://example.org/atlas/peak/node/431318775",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.912258600000001,
+          31.09818840000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/1074922698",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 1074922698,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/1074922698",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.945790199999999,
+          31.041525899999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/1074922700",
+      "properties": {
+        "name": "Timesguida",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 1074922700,
+        "osm_type": "node",
+        "elevation_m": 4088.0,
+        "uri": "http://example.org/atlas/peak/node/1074922700",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9471268,
+          31.036491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/2186773999",
+      "properties": {
+        "name": "Akioud",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2186773999,
+        "osm_type": "node",
+        "elevation_m": 4035.0,
+        "uri": "http://example.org/atlas/peak/node/2186773999",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.949665800000001,
+          31.04654690000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/2370493475",
+      "properties": {
+        "name": "Aourirt n'Ouassif",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370493475,
+        "osm_type": "node",
+        "elevation_m": 2726.0,
+        "uri": "http://example.org/atlas/peak/node/2370493475",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.903922299999999,
+          31.155168499999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/2370667565",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370667565,
+        "osm_type": "node",
+        "elevation_m": 3495.0,
+        "uri": "http://example.org/atlas/peak/node/2370667565",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9980757,
+          31.0426794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/2370763786",
+      "properties": {
+        "name": "Aksoual",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": "Q27529317",
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370763786,
+        "osm_type": "node",
+        "elevation_m": 3912.0,
+        "uri": "http://example.org/atlas/peak/node/2370763786",
+        "atlas_class": "Peak",
+        "wd_name": "Aksoual",
+        "wd_elevation_m": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.858380000000001,
+          31.11859069999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/3903735214",
+      "properties": {
+        "name": "2200 m",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 3903735214,
+        "osm_type": "node",
+        "elevation_m": 2200.0,
+        "uri": "http://example.org/atlas/peak/node/3903735214",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9182446,
+          31.1054425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/3914807936",
+      "properties": {
+        "name": "Toubkal Sommet ouest",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 3914807936,
+        "osm_type": "node",
+        "elevation_m": 4018.0,
+        "uri": "http://example.org/atlas/peak/node/3914807936",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9245605,
+          31.0558846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/4747221420",
+      "properties": {
+        "name": "Ras Ouanoukrim",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4747221420,
+        "osm_type": "node",
+        "elevation_m": 4083.0,
+        "uri": "http://example.org/atlas/peak/node/4747221420",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9457997,
+          31.041535699999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/4747223021",
+      "properties": {
+        "name": "Biiguinoussenne",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4747223021,
+        "osm_type": "node",
+        "elevation_m": 3976.0,
+        "uri": "http://example.org/atlas/peak/node/4747223021",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9502884,
+          31.0657711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/4747223022",
+      "properties": {
+        "name": "Afella",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4747223022,
+        "osm_type": "node",
+        "elevation_m": 4043.0,
+        "uri": "http://example.org/atlas/peak/node/4747223022",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9522783,
+          31.05248779999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/4747223023",
+      "properties": {
+        "name": "Talat n'Ifri",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4747223023,
+        "osm_type": "node",
+        "elevation_m": 3980.0,
+        "uri": "http://example.org/atlas/peak/node/4747223023",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.959829300000001,
+          31.0584721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/4747223036",
+      "properties": {
+        "name": "Igger n'Abdeli",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4747223036,
+        "osm_type": "node",
+        "elevation_m": 3815.0,
+        "uri": "http://example.org/atlas/peak/node/4747223036",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9304354,
+          31.0353794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/4747223037",
+      "properties": {
+        "name": "Bou Ouzzal",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4747223037,
+        "osm_type": "node",
+        "elevation_m": 3860.0,
+        "uri": "http://example.org/atlas/peak/node/4747223037",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.934402700000001,
+          31.043225499999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/4917515828",
+      "properties": {
+        "name": "Epave moteur avion",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4917515828,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/4917515828",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.917311199999999,
+          31.068489800000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6080509694",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6080509694,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/6080509694",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9226631,
+          31.019039300000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6080510520",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6080510520,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/6080510520",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.927212100000001,
+          31.0247048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6233087120",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6233087120,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/6233087120",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.892316,
+          31.017457100000012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6233087466",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6233087466,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/6233087466",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.884108500000002,
+          31.010531399999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6233088056",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6233088056,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/6233088056",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9005129,
+          31.018523700000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6331903770",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6331903770,
+        "osm_type": "node",
+        "elevation_m": 2250.0,
+        "uri": "http://example.org/atlas/peak/node/6331903770",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9205847,
+          31.1697204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6331903771",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6331903771,
+        "osm_type": "node",
+        "elevation_m": 2030.0,
+        "uri": "http://example.org/atlas/peak/node/6331903771",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9274941,
+          31.177100800000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6761188451",
+      "properties": {
+        "name": "Imouzzer",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6761188451,
+        "osm_type": "node",
+        "elevation_m": 3966.0,
+        "uri": "http://example.org/atlas/peak/node/6761188451",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.912480000000001,
+          31.066181399999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6761188522",
+      "properties": {
+        "name": "Afella norte",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6761188522,
+        "osm_type": "node",
+        "elevation_m": 4025.0,
+        "uri": "http://example.org/atlas/peak/node/6761188522",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.951282800000001,
+          31.055867100000007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6966667426",
+      "properties": {
+        "name": "Aiguille d'Ifni",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6966667426,
+        "osm_type": "node",
+        "elevation_m": 4080.0,
+        "uri": "http://example.org/atlas/peak/node/6966667426",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9127799,
+          31.0592406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6980159453",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6980159453,
+        "osm_type": "node",
+        "elevation_m": 3821.0,
+        "uri": "http://example.org/atlas/peak/node/6980159453",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9458648,
+          31.071089200000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6980162677",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6980162677,
+        "osm_type": "node",
+        "elevation_m": 3700.0,
+        "uri": "http://example.org/atlas/peak/node/6980162677",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.942391800000001,
+          31.0793171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6980162744",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6980162744,
+        "osm_type": "node",
+        "elevation_m": 3620.0,
+        "uri": "http://example.org/atlas/peak/node/6980162744",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8252658,
+          31.1321553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6980170278",
+      "properties": {
+        "name": "Angour",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6980170278,
+        "osm_type": "node",
+        "elevation_m": 3616.0,
+        "uri": "http://example.org/atlas/peak/node/6980170278",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.825497900000001,
+          31.1747756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6980177524",
+      "properties": {
+        "name": "Adrar Hadj",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6980177524,
+        "osm_type": "node",
+        "elevation_m": 3140.0,
+        "uri": "http://example.org/atlas/peak/node/6980177524",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.945479200000001,
+          31.107947100000008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6980180113",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6980180113,
+        "osm_type": "node",
+        "elevation_m": 3620.0,
+        "uri": "http://example.org/atlas/peak/node/6980180113",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8364733,
+          31.127581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/6980181486",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6980181486,
+        "osm_type": "node",
+        "elevation_m": 3182.0,
+        "uri": "http://example.org/atlas/peak/node/6980181486",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.849229200000001,
+          31.169167499999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/9051390978",
+      "properties": {
+        "name": "Tichki",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 9051390978,
+        "osm_type": "node",
+        "elevation_m": 3753.0,
+        "uri": "http://example.org/atlas/peak/node/9051390978",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8885756,
+          31.0886556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/9105812309",
+      "properties": {
+        "name": "Dome d'Ifni",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 9105812309,
+        "osm_type": "node",
+        "elevation_m": 3876.0,
+        "uri": "http://example.org/atlas/peak/node/9105812309",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9033199000000005,
+          31.0536746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/9105820554",
+      "properties": {
+        "name": "Afekhoi",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 9105820554,
+        "osm_type": "node",
+        "elevation_m": 3755.0,
+        "uri": "http://example.org/atlas/peak/node/9105820554",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9037986,
+          31.075200499999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/9854343401",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 9854343401,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/9854343401",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9345827,
+          31.0420978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/10951317132",
+      "properties": {
+        "name": "Tassgimout",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 10951317132,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/peak/node/10951317132",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9540115,
+          31.12710779999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/13943365722",
+      "properties": {
+        "name": "Mont Aglzim",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 13943365722,
+        "osm_type": "node",
+        "elevation_m": 3650.0,
+        "uri": "http://example.org/atlas/peak/node/13943365722",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.940732500000001,
+          31.085099599999992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/peak/node/13968963002",
+      "properties": {
+        "name": "Taoudja",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 13968963002,
+        "osm_type": "node",
+        "elevation_m": 2677.0,
+        "uri": "http://example.org/atlas/peak/node/13968963002",
+        "atlas_class": "Peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.895734,
+          31.1545034
+        ]
+      }
+    }
+  ]
+}
