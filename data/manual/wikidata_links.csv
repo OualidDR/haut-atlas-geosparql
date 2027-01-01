@@ -1,0 +1,5 @@
+feature,qid,distance_m,wikidata_name,accept,note
+hut/way/1190236696,Q3423265,21,refuge du Toubkal,no,Altitude identique (3207 m)
+hut/node/1827523097,Q71706399,7,refuge de Tazaghart,no,Même nom
+peak/node/6980170278,Q27529618,164,Anngour,no,Nom proche (Angour)
+peak/node/1074922700,Q2479152,15,djebel Ouanoukrim,no,"Timesguida est un des sommets du massif : sameAs discutable"

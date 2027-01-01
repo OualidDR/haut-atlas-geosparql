@@ -1,0 +1,20 @@
+PREFIX : <http://example.org/atlas/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?classe ?uri ?nom ?wkt WHERE {
+  {
+    VALUES (?type ?classe) {
+      (:Trail "Sentier") (:Route "Itineraire") (:Hut "Refuge") (:Lodging "Gite")
+      (:Ruin "Ruine") (:Peak "Sommet") (:Village "Village") (:WaterSource "Eau")
+      (:ProtectedArea "Parc") (:WikidataItem "Wikidata")
+    }
+    ?uri a ?type .
+  } UNION {
+    ?uri :duplicateOf ?autre .
+    BIND("Doublon" AS ?classe)
+  }
+  ?uri geo:hasGeometry/geo:asWKT ?wkt .
+  OPTIONAL { ?uri rdfs:label ?nom }
+}
+ORDER BY ?classe ?nom

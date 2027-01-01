@@ -43,3 +43,24 @@ geo:wktLiteral a rdfs:Datatype .
     rdfs:label "se termine à"@fr ; rdfs:domain :LinearFeature ; rdfs:range :Landmark .
 :hasTrail a owl:ObjectProperty ; rdfs:label "emprunte le sentier"@fr ;
     rdfs:domain :Route ; rdfs:range :Trail .
+
+# --- Ajouts de la phase 4 -------------------------------------------------
+# Sous-classes explicites : le raisonneur RDFS de GraphDB n'interprète pas owl:unionOf
+:Trail rdfs:subClassOf :LinearFeature .
+:Route rdfs:subClassOf :LinearFeature .
+:Village rdfs:subClassOf :Landmark .
+:Hut rdfs:subClassOf :Landmark .
+:Peak rdfs:subClassOf :Landmark .
+:WaterSource rdfs:subClassOf :Landmark .
+
+:Lodging a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Gîte ou hébergement"@fr .
+:Ruin a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Refuge en ruine"@fr .
+:WikidataItem a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "Élément Wikidata"@fr .
+
+:wikidataElevation a owl:DatatypeProperty ; rdfs:label "Altitude selon Wikidata (m)"@fr ;
+    rdfs:range xsd:decimal .
+:wikidataKind a owl:DatatypeProperty ; rdfs:label "Type selon Wikidata"@fr .
+:reviewNote a owl:DatatypeProperty ; rdfs:label "Note de vérification"@fr .
+:duplicateOf a owl:ObjectProperty ; rdfs:label "doublon de"@fr .
+
+geo:hasDefaultGeometry a owl:ObjectProperty ; rdfs:subPropertyOf geo:hasGeometry .

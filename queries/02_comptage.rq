@@ -1,0 +1,10 @@
+# Contrôle : nombre d'objets par classe
+PREFIX : <http://example.org/atlas/>
+
+SELECT ?class (COUNT(DISTINCT ?s) AS ?n) WHERE {
+  VALUES ?class { :Trail :Route :Hut :Lodging :Ruin :Peak :Village
+                  :WaterSource :ProtectedArea :WikidataItem }
+  ?s a ?class .
+}
+GROUP BY ?class
+ORDER BY ?class

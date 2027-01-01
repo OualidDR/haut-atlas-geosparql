@@ -1,0 +1,11 @@
+# Contrôle GeoSPARQL : distance Imlil -> sommet du Toubkal (environ 9,3 km depuis le nœud du village)
+PREFIX : <http://example.org/atlas/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+PREFIX uom: <http://www.opengis.net/def/uom/OGC/1.0/>
+
+SELECT ?metres WHERE {
+  <http://example.org/atlas/village/node/4076213431> geo:hasGeometry/geo:asWKT ?a .
+  <http://example.org/atlas/peak/node/87828608> geo:hasGeometry/geo:asWKT ?b .
+  BIND(geof:distance(?a, ?b, uom:metre) AS ?metres)
+}
