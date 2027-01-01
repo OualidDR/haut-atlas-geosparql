@@ -1,0 +1,7 @@
+requests
+SPARQLWrapper
+geopandas
+shapely>=2.1
+rdflib>=7
+
+pyproj>=3.5

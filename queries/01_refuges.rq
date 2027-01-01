@@ -1,0 +1,12 @@
+# Phase 5 : liste des refuges
+PREFIX : <http://example.org/atlas/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?hut ?name ?elevation ?wkt WHERE {
+  ?hut a :Hut ;
+       geo:hasGeometry/geo:asWKT ?wkt .
+  OPTIONAL { ?hut rdfs:label ?name }
+  OPTIONAL { ?hut :elevation ?elevation }
+}
+ORDER BY ?name

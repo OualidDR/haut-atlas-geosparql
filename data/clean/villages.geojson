@@ -1,0 +1,1349 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/748369069",
+      "properties": {
+        "name": "Sidi Chamarouch شمهروش ⵙⵉⴷⵉ ⵛⴰⵎⵀⴰⵕⵓⵛ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 748369069,
+        "osm_type": "node",
+        "elevation_m": 2350.0,
+        "uri": "http://example.org/atlas/village/node/748369069",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.912359999999999,
+          31.097923899999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/1076700530",
+      "properties": {
+        "name": "Amsouzart أمسوزارت",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 1076700530,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/1076700530",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.832544,
+          31.01562849999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2061730491",
+      "properties": {
+        "name": "Tamatert ⵜⴰⵎⴰⵜⴰⵔⵜ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2061730491,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2061730491",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9027667,
+          31.1421429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2370477901",
+      "properties": {
+        "name": "Ikkiss ⵉⴽⴽⵉⵙ Amssakrou",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370477901,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2370477901",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8893422,
+          31.1663649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2370493477",
+      "properties": {
+        "name": "Taddert ⵜⴰⴷⴷⴰⵔⵜ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370493477,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2370493477",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9226261000000004,
+          31.151488399999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2370493482",
+      "properties": {
+        "name": "Tinerhourhine ⵜⵉⵏⵖⵓⵖⵉⵏ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370493482,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2370493482",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8830643,
+          31.1574445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2370493488",
+      "properties": {
+        "name": "Aguersioual ⴰⴳⵔⵙⵉⵡⴰⵍ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370493488,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2370493488",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9247498,
+          31.1605223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2370493491",
+      "properties": {
+        "name": "Ait Souka ⴰⵢⵜ ⵙⵓⴽⴰ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2370493491,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2370493491",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9116998,
+          31.140251800000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2438450058",
+      "properties": {
+        "name": "Tisgouane تسغوان",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2438450058,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2438450058",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8467982,
+          31.017668899999993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2439090762",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2439090762,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2439090762",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9845104,
+          31.022023100000013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2447889352",
+      "properties": {
+        "name": "Amskere ⴰⵎⵙⴽⵔ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2447889352,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2447889352",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9000768,
+          31.170992000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2447889354",
+      "properties": {
+        "name": "Ouanesekra ⵡⴰⵏⵙⴽⵔⴰ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2447889354,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2447889354",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.856835,
+          31.154866400000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2447889359",
+      "properties": {
+        "name": "Tamguist ⵜⴰⵎⴳⵉⵙⵜ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2447889359,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2447889359",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8666192,
+          31.1558121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2447889361",
+      "properties": {
+        "name": "Talate n Chaoute ⵜⴰⵍⴰⵜ ⵏ ⵛⴰⵡⵜ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2447889361,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2447889361",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8663724,
+          31.1619175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2447889567",
+      "properties": {
+        "name": "Tacheddirt ⵜⴰⵛⴷⴷⵉⵔⵜ",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2447889567,
+        "osm_type": "node",
+        "elevation_m": 2314.0,
+        "uri": "http://example.org/atlas/village/node/2447889567",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.843767299999999,
+          31.155885500000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2571524802",
+      "properties": {
+        "name": "Tissaldai",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2571524802,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2571524802",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.851845000000002,
+          31.061269399999993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2961539488",
+      "properties": {
+        "name": "Iguanoudine",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2961539488,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2961539488",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.836382600000001,
+          31.023764599999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2961539784",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2961539784,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2961539784",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8301248999999995,
+          31.024814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2961539865",
+      "properties": {
+        "name": "Tazga",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2961539865,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2961539865",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8436519,
+          31.043000299999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2961540230",
+      "properties": {
+        "name": "Missour",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2961540230,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2961540230",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.848085300000001,
+          31.056428899999993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/2961540332",
+      "properties": {
+        "name": "Tagadirt",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2961540332,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/2961540332",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.840656600000001,
+          31.0447485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/3078936779",
+      "properties": {
+        "name": "Aroumd",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 3078936779,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/3078936779",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9170581,
+          31.1258746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/3097309647",
+      "properties": {
+        "name": "Ait Igrane آيت إيجران",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 3097309647,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/3097309647",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8576302,
+          31.017565200000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/3097309648",
+      "properties": {
+        "name": "Imhilene إمحيلن",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 3097309648,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/3097309648",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.861772,
+          31.017233300000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/4076213431",
+      "properties": {
+        "name": "Imlil ⵉⵎⵍⵉⵍ إمليل",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": "Q6004235",
+        "highway": null,
+        "ref": null,
+        "osm_id": 4076213431,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/4076213431",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.921819,
+          31.143888999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/5389456901",
+      "properties": {
+        "name": "Matate",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 5389456901,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/5389456901",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.943673099999999,
+          31.157291500000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/6208702016",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 6208702016,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/6208702016",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9115886,
+          31.179124799999993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/7836244419",
+      "properties": {
+        "name": "أكادير إن امحمد",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 7836244419,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/7836244419",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8334527000000005,
+          31.008502299999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/8255041702",
+      "properties": {
+        "name": "azib Agoudim",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 8255041702,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/8255041702",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.822480200000003,
+          31.1066466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/8255041704",
+      "properties": {
+        "name": "azib Tifni",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 8255041704,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/8255041704",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8622815,
+          31.103272899999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11049174423",
+      "properties": {
+        "name": "Tiziane",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11049174423,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11049174423",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9861558,
+          31.137943799999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11180990687",
+      "properties": {
+        "name": null,
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11180990687,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11180990687",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.981574999999999,
+          31.139799900000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11181029539",
+      "properties": {
+        "name": "Agouinane",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11181029539,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11181029539",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9776357,
+          31.137480499999988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11181029612",
+      "properties": {
+        "name": "Aït Aïssa",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11181029612,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11181029612",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.976233100000001,
+          31.13447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881364",
+      "properties": {
+        "name": "Tizi Zougouart",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881364,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881364",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.984885399999999,
+          31.132568599999992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881365",
+      "properties": {
+        "name": "Azerfsane",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881365,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881365",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.993798899999999,
+          31.16668600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881366",
+      "properties": {
+        "name": "Ait Ouissadene",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881366,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881366",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9863176000000005,
+          31.144823299999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881367",
+      "properties": {
+        "name": "Aït Ouaougmoute",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881367,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881367",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9837602,
+          31.1460496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881368",
+      "properties": {
+        "name": "Tizi Oussem",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881368,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881368",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.973603799999999,
+          31.118552900000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881370",
+      "properties": {
+        "name": "Tiziane",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881370,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881370",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9858324,
+          31.14229389999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881374",
+      "properties": {
+        "name": "Taddert",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881374,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881374",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.981545000000002,
+          31.1400585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11190881375",
+      "properties": {
+        "name": "Tahaliouine",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11190881375,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11190881375",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.979520900000001,
+          31.142651600000008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558398",
+      "properties": {
+        "name": "Ibrouane",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558398,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558398",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8381322,
+          31.017594900000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558399",
+      "properties": {
+        "name": "Takatert",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558399,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558399",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8455995,
+          31.0187223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558400",
+      "properties": {
+        "name": "Tisgouane",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558400,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558400",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.847890100000001,
+          31.017499400000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558401",
+      "properties": {
+        "name": "Imhelene",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558401,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558401",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.860968500000001,
+          31.020156599999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558402",
+      "properties": {
+        "name": "Timzakine",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558402,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558402",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.837665400000001,
+          31.034749400000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558403",
+      "properties": {
+        "name": "Annsfioune",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558403,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558403",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8325162,
+          31.049510600000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558404",
+      "properties": {
+        "name": "Azib Amtou",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558404,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558404",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8323015,
+          31.105846900000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558408",
+      "properties": {
+        "name": "Azib Assougolor",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558408,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558408",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.922203300000001,
+          31.120829099999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558409",
+      "properties": {
+        "name": "Taourirt n'Ait Mizane",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558409,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558409",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.920363899999999,
+          31.1335732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558410",
+      "properties": {
+        "name": "Acheim",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558410,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558410",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.919215199999999,
+          31.132095800000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558411",
+      "properties": {
+        "name": "Azib Amguedoul",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558411,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558411",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8545052,
+          31.15221839999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11222558412",
+      "properties": {
+        "name": "Tacheddirt",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11222558412,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11222558412",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8451263,
+          31.156343599999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11224859159",
+      "properties": {
+        "name": "Targa Imoula",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11224859159,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11224859159",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9155318,
+          31.1348805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/village/node/11224859160",
+      "properties": {
+        "name": "Tagadirt",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11224859160,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/village/node/11224859160",
+        "atlas_class": "Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.914897600000001,
+          31.1316233
+        ]
+      }
+    }
+  ]
+}

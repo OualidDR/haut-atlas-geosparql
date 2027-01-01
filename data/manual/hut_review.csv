@@ -1,0 +1,6 @@
+feature,name,decision,same_as,reason
+way/307322838,Refuge CAF du Toubkal,duplicate,way/1190236696,"39 m de Louis Neltner, même altitude : même bâtiment très probable"
+node/3749646550,Ruins de Refuge de Tacheddirt,ruin,,Le nom indique une ruine
+node/2689403886,Gite entre les vallées,lodging,,"Gîte d'après le nom, à confirmer"
+node/4827740640,Gite Tamsoult,lodging,,"Gîte d'après le nom, à confirmer"
+node/11957051669,Le Reflet D'Imlil,lodging,,"Probablement une maison d'hôtes, à confirmer"

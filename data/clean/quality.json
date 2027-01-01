@@ -1,0 +1,41 @@
+{
+  "layers": {
+    "trails": {
+      "raw": 555,
+      "clean": 555,
+      "excluded": 0
+    },
+    "hiking_routes": {
+      "raw": 1,
+      "clean": 1,
+      "excluded": 0
+    },
+    "huts": {
+      "raw": 9,
+      "clean": 9,
+      "excluded": 0
+    },
+    "water": {
+      "raw": 13,
+      "clean": 13,
+      "excluded": 0
+    },
+    "peaks": {
+      "raw": 41,
+      "clean": 41,
+      "excluded": 0
+    },
+    "villages": {
+      "raw": 56,
+      "clean": 56,
+      "excluded": 0
+    },
+    "park": {
+      "raw": 1,
+      "clean": 1,
+      "excluded": 0
+    }
+  },
+  "wikidata": 20,
+  "excluded": []
+}

@@ -1,0 +1,221 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/node/1827523097",
+      "properties": {
+        "name": "Refuge Tazaghart",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 1827523097,
+        "osm_type": "node",
+        "elevation_m": 3000.0,
+        "uri": "http://example.org/atlas/hut/node/1827523097",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9622198,
+          31.075993400000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/node/2689403886",
+      "properties": {
+        "name": "Gite entre les vallées",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 2689403886,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/hut/node/2689403886",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8548283,
+          31.15227459999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/node/3749646550",
+      "properties": {
+        "name": "Ruins de Refuge de Tacheddirt",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 3749646550,
+        "osm_type": "node",
+        "elevation_m": 1750.0,
+        "uri": "http://example.org/atlas/hut/node/3749646550",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8462882,
+          31.156372499999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/node/4827740640",
+      "properties": {
+        "name": "Gite Tamsoult",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 4827740640,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/hut/node/4827740640",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.926247600000001,
+          31.1343984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/node/11957051669",
+      "properties": {
+        "name": "Le Reflet D'Imlil",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 11957051669,
+        "osm_type": "node",
+        "elevation_m": null,
+        "uri": "http://example.org/atlas/hut/node/11957051669",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.924758500000001,
+          31.1383854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/way/81950534",
+      "properties": {
+        "name": "Refuge des Mouflons",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 81950534,
+        "osm_type": "way",
+        "elevation_m": 3207.0,
+        "uri": "http://example.org/atlas/hut/way/81950534",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.937362800000001,
+          31.063935799999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/way/307322838",
+      "properties": {
+        "name": "Refuge CAF du Toubkal",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 307322838,
+        "osm_type": "way",
+        "elevation_m": 3207.0,
+        "uri": "http://example.org/atlas/hut/way/307322838",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.937555650000001,
+          31.0635142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/way/356977160",
+      "properties": {
+        "name": "Refuge Tamsoult",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 356977160,
+        "osm_type": "way",
+        "elevation_m": 2250.0,
+        "uri": "http://example.org/atlas/hut/way/356977160",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9679398500000005,
+          31.097449200000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "http://example.org/atlas/hut/way/1190236696",
+      "properties": {
+        "name": "Refuge Louis Neltner",
+        "sac_scale": null,
+        "surface": null,
+        "wikidata": null,
+        "highway": null,
+        "ref": null,
+        "osm_id": 1190236696,
+        "osm_type": "way",
+        "elevation_m": 3207.0,
+        "uri": "http://example.org/atlas/hut/way/1190236696",
+        "atlas_class": "Hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9378870500000005,
+          31.063726000000003
+        ]
+      }
+    }
+  ]
+}

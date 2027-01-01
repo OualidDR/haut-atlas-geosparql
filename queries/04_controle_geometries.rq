@@ -1,0 +1,8 @@
+# Contrôle : objets ayant plusieurs géométries (attendu : aucun résultat)
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+
+SELECT ?s (COUNT(DISTINCT ?wkt) AS ?n) WHERE {
+  ?s geo:hasGeometry/geo:asWKT ?wkt .
+}
+GROUP BY ?s
+HAVING (COUNT(DISTINCT ?wkt) > 1)
